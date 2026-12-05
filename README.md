@@ -1,4 +1,4 @@
-# A.O.U Export & Import — Odoo 19
+# A.O.U Export & Import — Odoo
 
 This repository section documents the operational workflow and high-level system architecture of A.O.U Export & Import.
 
